@@ -1,13 +1,15 @@
 ## Hi there 👋
 
 ### 🔭  Neural Engineering PhD candidate
-
-- working on optimizing spinal cord stimulation for somatosensory neuroprosthetics.
-- I build tools and run experiments to help restore sensory feedback in amputees.
-- My work sits at the intersection of neuroscience, signal processing, and medical devices.
+- Optimizing spinal cord stimulation for somatosensory neuroprosthetics.
+- Building tools and running experiments to help restore sensory feedback in amputees.
+- Neuroscience | Signal processing | Medical devices.
 
 ### 👩🏾‍💻 Tech & Tools
 **Languages:** Python · MATLAB · Arduino
 
 ### ⚡ Fun fact
 Me encanta enseñar
+- [Ashesi University](https://github.com/GJAnsah/AshesiLectures)
+- [Biomedical Engieering Department | KNUST](https://github.com/GJAnsah/KNUSTNeuro_Schedule)
+- [TReND-CaMinA](https://github.com/trendinafrica/TReND-CaMinA)
