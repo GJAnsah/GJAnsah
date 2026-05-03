@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-### 🔭  Neural Engineering PhD candidate
+### Neural Engineer
 - Optimizing spinal cord stimulation for somatosensory neuroprosthetics.
 - Building tools and running experiments to help restore sensory feedback in amputees.
 - Neuroscience | Signal processing | Medical devices.
